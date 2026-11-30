@@ -112,6 +112,7 @@ export enum GameMapType {
   PulicatLake = "Pulicat Lake", // map-generator/assets/maps/pulicatlake/info.json
   QingChina = "Qing China", // map-generator/assets/maps/qingchina/info.json
   RioDeJaneiro = "Rio de Janeiro", // map-generator/assets/maps/riodejaneiro/info.json
+  RoofOfTheWorld = "Roof of the World", // map-generator/assets/maps/roofoftheworld/info.json
   Russia = "Russia", // map-generator/assets/maps/russia/info.json
   SanFrancisco = "San Francisco", // map-generator/assets/maps/sanfrancisco/info.json
   Scandinavia = "Scandinavia", // map-generator/assets/maps/scandinavia/info.json
@@ -2186,6 +2187,16 @@ export const maps: readonly MapInfo[] = [
     themes: ["south_america"],
     author: "Renan Scarpin",
     location: { lat: -22.9, lon: -43.2 },
+  },
+  {
+    id: "RoofOfTheWorld",
+    type: GameMapType.RoofOfTheWorld,
+    translationKey: "map.roofoftheworld",
+    categories: ["new", "asia"],
+    defaultNationCount: 10,
+    author: "jaziciz",
+    descriptionKey: "map_description.roofoftheworld",
+    location: { lat: 31.9, lon: 86.4 },
   },
   {
     id: "Russia",

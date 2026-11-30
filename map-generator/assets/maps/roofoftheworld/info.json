@@ -1,0 +1,62 @@
+{
+  "$schema": "../../../info.schema.json",
+  "id": "RoofOfTheWorld",
+  "name": "Roof of the World",
+  "translation_key": "map.roofoftheworld",
+  "categories": ["new", "asia"],
+  "location": { "lat": 31.9, "lon": 86.4 },
+  "description": "Created by the collision of two continents and spanning the towering Himalayas and high-altitude Tibetan Plateau, Top of the World is a terrain-based map with two interconnected river systems and many separate bodies of water.",
+  "author": "jaziciz",
+  "nations": [
+    {
+      "coordinates": [1842, 852],
+      "flag": "tibet",
+      "name": "Lhasa"
+    },
+    {
+      "coordinates": [1882, 700],
+      "flag": "tibet",
+      "name": "Nagqu"
+    },
+    {
+      "coordinates": [1292, 975],
+      "flag": "np",
+      "name": "Kathmandu"
+    },
+    {
+      "coordinates": [891, 788],
+      "flag": "in",
+      "name": "Nainital"
+    },
+    {
+      "coordinates": [1682, 989],
+      "flag": "bt",
+      "name": "Thimphu"
+    },
+    {
+      "coordinates": [664, 393],
+      "flag": "in",
+      "name": "Leh"
+    },
+    {
+      "coordinates": [522, 289],
+      "flag": "in",
+      "name": "Skardu"
+    },
+    {
+      "coordinates": [752, 24],
+      "flag": "tibet",
+      "name": "Hotan Prefecture"
+    },
+    {
+      "coordinates": [434, 519],
+      "flag": "pk",
+      "name": "Lahore"
+    },
+    {
+      "coordinates": [319, 382],
+      "flag": "pk",
+      "name": "Islamabad"
+    }
+  ]
+}

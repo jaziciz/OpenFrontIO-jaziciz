@@ -1,0 +1,73 @@
+{
+  "categories": ["new", "asia"],
+  "id": "RoofOfTheWorld",
+  "map": {
+    "height": 1216,
+    "num_land_tiles": 2216569,
+    "width": 2312
+  },
+  "map16x": {
+    "height": 304,
+    "num_land_tiles": 134515,
+    "width": 578
+  },
+  "map4x": {
+    "height": 608,
+    "num_land_tiles": 548726,
+    "width": 1156
+  },
+  "name": "Roof of the World",
+  "nations": [
+    {
+      "coordinates": [1842, 852],
+      "flag": "tibet",
+      "name": "Lhasa"
+    },
+    {
+      "coordinates": [1882, 700],
+      "flag": "tibet",
+      "name": "Nagqu"
+    },
+    {
+      "coordinates": [1292, 975],
+      "flag": "np",
+      "name": "Kathmandu"
+    },
+    {
+      "coordinates": [891, 788],
+      "flag": "in",
+      "name": "Nainital"
+    },
+    {
+      "coordinates": [1682, 989],
+      "flag": "bt",
+      "name": "Thimphu"
+    },
+    {
+      "coordinates": [664, 393],
+      "flag": "in",
+      "name": "Leh"
+    },
+    {
+      "coordinates": [522, 289],
+      "flag": "in",
+      "name": "Skardu"
+    },
+    {
+      "coordinates": [752, 24],
+      "flag": "tibet",
+      "name": "Hotan Prefecture"
+    },
+    {
+      "coordinates": [434, 519],
+      "flag": "pk",
+      "name": "Lahore"
+    },
+    {
+      "coordinates": [319, 382],
+      "flag": "pk",
+      "name": "Islamabad"
+    }
+  ],
+  "translation_key": "map.roofoftheworld"
+}
