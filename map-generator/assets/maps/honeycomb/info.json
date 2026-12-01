@@ -1,0 +1,117 @@
+{
+  "$schema": "../../../info.schema.json",
+  "id": "Honeycomb",
+  "name": "Honeycomb",
+  "translation_key": "map.honeycomb",
+  "categories": ["arcade", "new"],
+  "description": "Buzz! Does this look familiar to anybody? Conquer the hexagons in this many-sided wonder!",
+  "themes": ["arcade"],
+  "author": "jaziciz",
+  "nations": [
+    {
+      "coordinates": [559, 552],
+      "flag": "",
+      "name": "Busy Bees"
+    },
+    {
+      "coordinates": [684, 557],
+      "flag": "",
+      "name": "Crystal Lattices"
+    },
+    {
+      "coordinates": [624, 550],
+      "flag": "",
+      "name": "Compound Eyeballs"
+    },
+    {
+      "coordinates": [623, 228],
+      "flag": "",
+      "name": "Xylem Tubes"
+    },
+    {
+      "coordinates": [561, 229],
+      "flag": "",
+      "name": "Basalt Pillars"
+    },
+    {
+      "coordinates": [688, 228],
+      "flag": "",
+      "name": "Voracious Wasps"
+    },
+    {
+      "coordinates": [345, 392],
+      "flag": "",
+      "name": "Tasty Stroopwafels"
+    },
+    {
+      "coordinates": [278, 390],
+      "flag": "",
+      "name": "Pineapple's Skin"
+    },
+    {
+      "coordinates": [405, 391],
+      "flag": "",
+      "name": "Cluster of Bubbles"
+    },
+    {
+      "coordinates": [902, 391],
+      "flag": "",
+      "name": "Aluminum Core"
+    },
+    {
+      "coordinates": [841, 391],
+      "flag": "",
+      "name": "Hive Mind"
+    },
+    {
+      "coordinates": [965, 389],
+      "flag": "",
+      "name": "Risky Board Game"
+    },
+    {
+      "coordinates": [904, 713],
+      "flag": "",
+      "name": "Lovely Diatoms"
+    },
+    {
+      "coordinates": [964, 714],
+      "flag": "",
+      "name": "Chill Convection Cells"
+    },
+    {
+      "coordinates": [840, 714],
+      "flag": "",
+      "name": "Interesting Tripe"
+    },
+    {
+      "coordinates": [621, 879],
+      "flag": "",
+      "name": "Plenty of Hex Nuts"
+    },
+    {
+      "coordinates": [685, 874],
+      "flag": "",
+      "name": "Soccer Ball Heaven"
+    },
+    {
+      "coordinates": [559, 877],
+      "flag": "",
+      "name": "Geodesic Wonder"
+    },
+    {
+      "coordinates": [341, 712],
+      "flag": "",
+      "name": "Viral Scourge"
+    },
+    {
+      "coordinates": [279, 711],
+      "flag": "",
+      "name": "Charming Radiolarians"
+    },
+    {
+      "coordinates": [404, 712],
+      "flag": "",
+      "name": "Telescope Mirrors"
+    }
+  ]
+}

@@ -68,6 +68,7 @@ export enum GameMapType {
   Halkidiki = "Halkidiki", // map-generator/assets/maps/halkidiki/info.json
   Hawaii = "Hawaii", // map-generator/assets/maps/hawaii/info.json
   Hecatestrait = "Hecate Strait", // map-generator/assets/maps/hecatestrait/info.json
+  Honeycomb = "Honeycomb", // map-generator/assets/maps/honeycomb/info.json
   HongKong = "Hong Kong", // map-generator/assets/maps/hongkong/info.json
   HornOfAfrica = "Horn Of Africa", // map-generator/assets/maps/hornofafrica/info.json
   Iceland = "Iceland", // map-generator/assets/maps/iceland/info.json
@@ -1530,6 +1531,16 @@ export const maps: readonly MapInfo[] = [
     themes: ["north_america"],
     author: "Liam Langford",
     location: { lat: 53.3, lon: -130.8 },
+  },
+  {
+    id: "Honeycomb",
+    type: GameMapType.Honeycomb,
+    translationKey: "map.honeycomb",
+    categories: ["arcade", "new"],
+    defaultNationCount: 21,
+    themes: ["arcade"],
+    author: "jaziciz",
+    descriptionKey: "map_description.honeycomb",
   },
   {
     id: "HongKong",
