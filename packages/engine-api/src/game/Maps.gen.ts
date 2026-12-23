@@ -127,6 +127,7 @@ export enum GameMapType {
   TaiwanStrait = "Taiwan Strait", // map-generator/assets/maps/taiwanstrait/info.json
   TheBox = "The Box", // map-generator/assets/maps/thebox/info.json
   TierraDelFuego = "Tierra Del Fuego", // map-generator/assets/maps/tierradelfuego/info.json
+  TikehauAtoll = "Tikehau Atoll", // map-generator/assets/maps/tikehauatoll/info.json
   Titan = "Titan", // map-generator/assets/maps/titan/info.json
   Tourney1 = "Tourney 2 Teams", // map-generator/assets/maps/tourney1/info.json
   Tourney2 = "Tourney 3 Teams", // map-generator/assets/maps/tourney2/info.json
@@ -2392,6 +2393,16 @@ export const maps: readonly MapInfo[] = [
     author: "Tristar",
     descriptionKey: "map_description.tierradelfuego",
     location: { lat: -54, lon: -68.5 },
+  },
+  {
+    id: "TikehauAtoll",
+    type: GameMapType.TikehauAtoll,
+    translationKey: "map.tikehauatoll",
+    categories: ["oceania", "new"],
+    defaultNationCount: 7,
+    themes: ["oceania"],
+    descriptionKey: "map_description.tikehauatoll",
+    location: { lat: -15.002, lon: -148.176 },
   },
   {
     id: "Titan",

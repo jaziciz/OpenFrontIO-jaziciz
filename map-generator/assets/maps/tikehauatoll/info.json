@@ -1,0 +1,48 @@
+{
+  "$schema": "../../../info.schema.json",
+  "id": "TikehauAtoll",
+  "name": "Tikehau Atoll",
+  "display_name": "Tikehau Atoll",
+  "translation_key": "map.tikehauatoll",
+  "categories": ["oceania", "new"],
+  "location": { "lat": -15.002, "lon": -148.176 },
+  "description": "A small atoll in French Polynesia.",
+  "themes": ["oceania"],
+  "nations": [
+    {
+      "coordinates": [639, 2483],
+      "flag": "pf",
+      "name": "Tuherahera"
+    },
+    {
+      "coordinates": [2093, 350],
+      "flag": "pf",
+      "name": "Teoo"
+    },
+    {
+      "coordinates": [779, 557],
+      "flag": "pf",
+      "name": "Teavatia"
+    },
+    {
+      "coordinates": [2672, 1249],
+      "flag": "pf",
+      "name": "Motu Ohihi"
+    },
+    {
+      "coordinates": [1614, 2165],
+      "flag": "us",
+      "name": "Disgruntled Tourists"
+    },
+    {
+      "coordinates": [293, 1141],
+      "flag": "pf",
+      "name": "Hararu"
+    },
+    {
+      "coordinates": [2259, 1810],
+      "flag": "",
+      "name": "Sea Turtles"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "categories": ["oceania", "new"],
+  "display_name": "Tikehau Atoll",
+  "id": "TikehauAtoll",
+  "map": {
+    "height": 2676,
+    "num_land_tiles": 601557,
+    "width": 2788
+  },
+  "map16x": {
+    "height": 669,
+    "num_land_tiles": 35595,
+    "width": 697
+  },
+  "map4x": {
+    "height": 1338,
+    "num_land_tiles": 147676,
+    "width": 1394
+  },
+  "name": "Tikehau Atoll",
+  "nations": [
+    {
+      "coordinates": [639, 2483],
+      "flag": "pf",
+      "name": "Tuherahera"
+    },
+    {
+      "coordinates": [2093, 350],
+      "flag": "pf",
+      "name": "Teoo"
+    },
+    {
+      "coordinates": [779, 557],
+      "flag": "pf",
+      "name": "Teavatia"
+    },
+    {
+      "coordinates": [2672, 1249],
+      "flag": "pf",
+      "name": "Motu Ohihi"
+    },
+    {
+      "coordinates": [1614, 2165],
+      "flag": "us",
+      "name": "Disgruntled Tourists"
+    },
+    {
+      "coordinates": [293, 1141],
+      "flag": "pf",
+      "name": "Hararu"
+    },
+    {
+      "coordinates": [2259, 1810],
+      "flag": "",
+      "name": "Sea Turtles"
+    }
+  ],
+  "themes": ["oceania"],
+  "translation_key": "map.tikehauatoll"
+}
